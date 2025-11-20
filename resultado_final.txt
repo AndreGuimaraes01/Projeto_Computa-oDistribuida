@@ -1,0 +1,7 @@
+--- Resultado Final da Eleição ---
+Luffy: 1
+Zoro: 1
+Nami: 0
+Usopp: 0
+----------------------------------
+Total de votos: 2

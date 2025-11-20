@@ -1,0 +1,11 @@
+[2025-11-17 23:07:41] Servidor iniciado.
+[2025-11-17 23:13:45] Cliente conectado: eleitor1
+[2025-11-17 23:15:23] Cliente eleitor1 solicitou LIST
+[2025-11-17 23:15:33] Cliente eleitor1 votou com sucesso (VOTE Luffy)
+[2025-11-17 23:16:53] Cliente eleitor1 tentou votar duplicado (VOTE Luffy)
+[2025-11-17 23:17:01] Cliente eleitor1 tentou votar duplicado (VOTE Zoro)
+[2025-11-17 23:17:36] Cliente conectado: eleitor2
+[2025-11-17 23:18:35] Cliente eleitor2 votou com sucesso (VOTE Zoro)
+[2025-11-17 23:18:46] Cliente eleitor2 solicitou SCORE
+[2025-11-17 23:19:50] ADMIN: Comando ADMIN CLOSE recebido.
+[2025-11-17 23:19:50] Arquivo resultado_final.txt gerado.
